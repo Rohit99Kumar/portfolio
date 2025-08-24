@@ -1,0 +1,78 @@
+/* ===== Global Styles ===== */
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background: #f4f7f9;
+  color: #333;
+  line-height: 1.6;
+  transition: background 0.3s, color 0.3s;
+}
+header {
+  background: linear-gradient(to right, #0052D4, #4364F7, #6FB1FC);
+  color: white;
+  text-align: center;
+  padding: 2rem;
+  transition: background 0.3s;
+}
+header h1 { font-size: 2.2rem; }
+nav {
+  background: #222;
+  padding: 0.8rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+nav a {
+  color: #f4f4f4;
+  margin: 0 12px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: 0.3s;
+}
+nav a:hover { color: #6FB1FC; }
+
+#toggleBtn {
+  margin-left: auto;
+  padding: 0.4rem 0.8rem;
+  border-radius: 6px;
+  border: none;
+  background: #6FB1FC;
+  color: white;
+  cursor: pointer;
+  font-weight: bold;
+  transition: 0.3s;
+}
+#toggleBtn:hover { background: #0052D4; }
+
+section { padding: 2rem 10%; }
+h2 {
+  color: #0052D4;
+  margin-bottom: 1.2rem;
+  border-bottom: 3px solid #6FB1FC;
+  display: inline-block;
+}
+.card {
+  background: white;
+  padding: 1.5rem;
+  border-radius: 12px;
+  margin-bottom: 1.5rem;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  transition: background 0.3s, color 0.3s;
+}
+footer {
+  text-align: center;
+  padding: 1rem;
+  background: #222;
+  color: white;
+  margin-top: 2rem;
+  transition: background 0.3s, color 0.3s;
+}
+
+/* ===== Dark Mode ===== */
+body.dark {
+  background: #121212;
+  color: #f4f4f4;
+}
+body.dark nav { background: #111; }
+body.dark .card { background: #1e1e1e; color: #f4f4f4; }
+body.dark footer { background: #111; color: #aaa; }
